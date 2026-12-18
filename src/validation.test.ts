@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {productInput,reviewInput,profileInput,sellerInput} from "./validation.js";
+const valid={name:"Original Template",category:"Website Templates",shortDescription:"Responsive editable HTML",description:"An original template with responsive CSS and clean typography.",thumbnail:"https://example.com/cover.png",previewImages:[],price:25,discountPrice:19,tags:["HTML"]};
+test("valid product price and metadata",()=>assert.equal(productInput.parse(valid).discountPrice,19));
+test("invalid discount is rejected",()=>assert.equal(productInput.safeParse({...valid,discountPrice:30}).success,false));
+test("invalid image protocol is rejected",()=>assert.equal(productInput.safeParse({...valid,thumbnail:"javascript:alert(1)"}).success,false));
+test("rating must be within 1–5",()=>assert.equal(reviewInput.safeParse({rating:6,comment:"Test review"}).success,false));
+test("profile validation strips unauthorized role and blocked fields",()=>assert.deepEqual(profileInput.parse({name:"New Name",role:"admin",blocked:false}),{name:"New Name"}));
+test("seller application validates required information",()=>assert.equal(sellerInput.safeParse({storeName:"A",description:"Too short"}).success,false));
