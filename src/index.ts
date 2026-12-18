@@ -18,8 +18,8 @@ app.use(helmet({crossOriginResourcePolicy:{policy:"cross-origin"}}));
 app.use(cors({origin:env.CLIENT_URL||"http://localhost:3000",credentials:true}));
 app.use("/api/auth",rateLimit({windowMs:60000,limit:120}));
 app.post("/api/auth/sign-up/email",express.json(),(req,res,next)=>{
- const evaluated=z.object({name:z.string().trim().min(2).max(80),email:z.email(),image:httpUrl,password:z.string().max(128)}).safeParse(req.body);
- if(!evaluated.success)return res.status(400).json({message:"Enter a valid name, email, profile image URL and password."});
+ const evaluated=z.object({name:z.string().trim().min(2).max(80),email:z.email(),image:z.preprocess(v=>typeof v==="string"&&v.trim()===""?undefined:v,httpUrl.optional()),password:z.string().max(128)}).safeParse(req.body);
+ if(!evaluated.success)return res.status(400).json({message:"Enter a valid name, email and password. If provided, use a valid photo URL."});
  const password=evaluated.data.password;
  if(!/^(?=.*[A-Z])(?=.*[a-z]).{6,}$/.test(password))return res.status(400).json({message:"Password needs uppercase, lowercase and at least 6 characters."});
  req.body=evaluated.data;
