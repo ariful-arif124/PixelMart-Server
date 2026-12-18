@@ -39,7 +39,7 @@ seller.get("/overview",async(req,res)=>{
  const [p]=await products.aggregate([{$match:{sellerId}},{$group:{_id:null,total:{$sum:1},approved:{$sum:{$cond:[{$eq:["$status","approved"]},1,0]}},pending:{$sum:{$cond:[{$eq:["$status","pending"]},1,0]}},rejected:{$sum:{$cond:[{$eq:["$status","rejected"]},1,0]}},rating:{$avg:"$rating"}}}]).toArray();
  const [s]=await orders.aggregate([...salesPipeline(sellerId),{$group:{_id:null,sales:{$sum:"$quantity"},gross:{$sum:"$gross"},commission:{$sum:"$commission"},net:{$sum:"$net"}}}]).toArray();
  const monthly=await orders.aggregate([...salesPipeline(sellerId),{$group:{_id:{$dateToString:{format:"%Y-%m",date:"$date"}},sales:{$sum:"$quantity"},gross:{$sum:"$gross"},net:{$sum:"$net"}}},{$sort:{_id:1}}]).toArray();
- res.json({stats:{...p,...s},monthly,best:(await products.find({sellerId}).sort({totalSales:-1}).limit(5).toArray()).map(publicProduct)});
+ const [ratingStats]=await reviews.aggregate([{$match:{sellerId,removed:{$ne:true}}},{$group:{_id:null,rating:{$avg:"$rating"}}}]).toArray(); res.json({stats:{...p,...s,rating:ratingStats?.rating||0},monthly,best:(await products.find({sellerId}).sort({totalSales:-1}).limit(5).toArray()).map(publicProduct)});
 });
 seller.get("/reviews",async(req,res)=>{
  const f:any={sellerId:actor(req).id,removed:{$ne:true}};
