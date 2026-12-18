@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "form-studio",
+    "name": "Form Studio",
+    "category": "Website Templates",
+    "shortDescription": "Minimal design studio portfolio for independent creators.",
+    "description": "Minimal design studio portfolio. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 12,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "verdant",
+    "name": "Verdant",
+    "category": "Website Templates",
+    "shortDescription": "Botanical lifestyle store for independent creators.",
+    "description": "Botanical lifestyle store. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 19,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "orbit",
+    "name": "Orbit Dashboard",
+    "category": "UI Kits",
+    "shortDescription": "Analytics dashboard interface kit for independent creators.",
+    "description": "Analytics dashboard interface kit. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 26,
+    "tags": [
+      "ui kits",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "folio",
+    "name": "Folio One",
+    "category": "Website Templates",
+    "shortDescription": "Editorial portfolio layout for independent creators.",
+    "description": "Editorial portfolio layout. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 33,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "monograph",
+    "name": "Monograph",
+    "category": "Website Templates",
+    "shortDescription": "Architecture portfolio template for independent creators.",
+    "description": "Architecture portfolio template. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 40,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "tempo",
+    "name": "Tempo",
+    "category": "UI Kits",
+    "shortDescription": "Task management interface kit for independent creators.",
+    "description": "Task management interface kit. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 12,
+    "tags": [
+      "ui kits",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "nova",
+    "name": "Nova Landing",
+    "category": "Source Code",
+    "shortDescription": "Responsive SaaS landing source code for independent creators.",
+    "description": "Responsive SaaS landing source code. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 19,
+    "tags": [
+      "source code",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "clay",
+    "name": "Clay & Co.",
+    "category": "Website Templates",
+    "shortDescription": "Craft business landing template for independent creators.",
+    "description": "Craft business landing template. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 26,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "stack",
+    "name": "Stack Panels",
+    "category": "UI Kits",
+    "shortDescription": "Modular application components for independent creators.",
+    "description": "Modular application components. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 33,
+    "tags": [
+      "ui kits",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "type",
+    "name": "Type Editorial",
+    "category": "Website Templates",
+    "shortDescription": "Minimal editorial publication design for independent creators.",
+    "description": "Minimal editorial publication design. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 40,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "arc",
+    "name": "Arc Portfolio",
+    "category": "Website Templates",
+    "shortDescription": "Creative portfolio HTML template for independent creators.",
+    "description": "Creative portfolio HTML template. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 12,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "field",
+    "name": "Field Notes",
+    "category": "E-books",
+    "shortDescription": "Browsable digital creative handbook for independent creators.",
+    "description": "Browsable digital creative handbook. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 19,
+    "tags": [
+      "e-books",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "pixel",
+    "name": "Pixel Blocks",
+    "category": "Source Code",
+    "shortDescription": "Responsive component source collection for independent creators.",
+    "description": "Responsive component source collection. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 26,
+    "tags": [
+      "source code",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "mosaic",
+    "name": "Mosaic Slides",
+    "category": "Presentations",
+    "shortDescription": "HTML presentation layout slides for independent creators.",
+    "description": "HTML presentation layout slides. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 33,
+    "tags": [
+      "presentations",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  },
+  {
+    "slug": "linen",
+    "name": "Linen Shop",
+    "category": "Website Templates",
+    "shortDescription": "Minimal storefront layout for independent creators.",
+    "description": "Minimal storefront layout. This original downloadable HTML resource includes a responsive layout, coordinated color palette, and editable CSS. Open it in a browser or customize the source to fit your project.",
+    "price": 40,
+    "tags": [
+      "website templates",
+      "HTML",
+      "responsive",
+      "design"
+    ]
+  }
+]
