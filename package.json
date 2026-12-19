@@ -9,32 +9,33 @@
     "start": "node dist/index.js",
     "seed": "node --import tsx src/seed.ts",
     "admin": "node --import tsx src/admin.ts",
-    "test": "npm run build && node --test dist/*.test.js"
+    "test": "npm run build && node --test dist/*.test.js",
+    "migrate:storage": "node --import tsx src/migrate-storage.ts"
   },
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
-    "better-auth": "^1.4.0",
-    "dotenv": "^17.2.0",
-    "express": "^5.1.0",
-    "cors": "^2.8.5",
-    "mongodb": "^6.20.0",
-    "jose": "^6.1.0",
-    "stripe": "^20.0.0",
-    "multer": "^2.0.2",
-    "helmet": "^8.1.0",
-    "express-rate-limit": "^8.1.0",
     "@aws-sdk/client-s3": "^3.900.0",
     "@aws-sdk/s3-request-presigner": "^3.900.0",
+    "better-auth": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jose": "^6.1.0",
+    "mongodb": "^6.20.0",
+    "multer": "^2.0.2",
+    "stripe": "^20.0.0",
     "zod": "^4.1.0"
   },
   "devDependencies": {
-    "typescript": "^5.9.0",
-    "tsx": "^4.20.0",
-    "@types/node": "^22.0.0",
-    "@types/express": "^5.0.0",
     "@types/cors": "^2.8.0",
-    "@types/multer": "^2.0.0"
+    "@types/express": "^5.0.0",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
   }
 }
