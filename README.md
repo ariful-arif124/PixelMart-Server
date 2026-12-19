@@ -238,6 +238,39 @@ The backend also integrates with Stripe for payments and Google Gemini for AI re
 - Private and authorized digital downloads
 - Environment-based secret management
 
+
+## JWT Verification and Role-Based Authorization
+
+PixelMart uses Better Auth with the MongoDB adapter for authentication and the Better Auth JWT plugin for API authorization.
+
+The authentication flow works as follows:
+
+1. Better Auth authenticates the user and creates a session.
+2. The JWT plugin issues a token with a 15-minute expiration time.
+3. The frontend sends the JWT through the Authorization Bearer header.
+4. The Express verifyToken middleware verifies the token signature using JOSE and the Better Auth JWKS endpoint.
+5. The middleware validates the token issuer, audience and expiration.
+6. The active Better Auth session is checked against the authenticated token subject.
+7. The current user record is retrieved from MongoDB to verify account status and permissions.
+8. Blocked accounts are denied access to protected API endpoints.
+9. Role-specific middleware verifies whether the authenticated user has the required permissions.
+
+### Authorization Middleware
+
+| Middleware | Purpose |
+|---|---|
+| verifyToken | Verify JWT and active authentication session |
+| verifyAdmin | Restrict access to administrators |
+| verifySeller | Restrict access to sellers |
+| verifyBuyer | Restrict access to buyers |
+
+Missing, invalid and expired authentication credentials return HTTP 401. Blocked accounts and insufficient role permissions return HTTP 403.
+
+New user accounts receive the Buyer role by default. Role and blocked status cannot be assigned through public registration inputs.
+
+Administrative account management also includes safeguards against self-demotion and blocking or demoting the last active administrator.
+
+
 ## Production Deployment
 
 The backend is deployed on Render.
